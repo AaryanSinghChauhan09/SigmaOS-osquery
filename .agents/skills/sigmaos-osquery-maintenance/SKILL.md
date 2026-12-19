@@ -1,6 +1,6 @@
 ---
 name: sigmaos-osquery-maintenance
-description: Maintain SigmaOS-osquery (component): SigmaOS integration component
+description: "Maintain SigmaOS-osquery (component): SigmaOS integration component"
 ---
 
 # SigmaOS-osquery Maintenance & Parity Skill
