@@ -2,4 +2,4 @@
 name = "SigmaOS-osquery"
 kind = "component"
 version = "0.1.0"
-description = "SigmaOS integration component"
+description = "SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library"
