@@ -1,6 +1,6 @@
 # SigmaOS-osquery
 
-SigmaOS integration component
+SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library.
 
 ## Overview
 
