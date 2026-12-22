@@ -6,7 +6,7 @@ SigmaOS integration component
 
 SigmaOS-osquery is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-osquery`
 
 **Depends on:** (none)
 

@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library"
 
+[contract]
+provides = ["sigmaos-osquery"]
+depends_on = []
+
 [maturity]
 status = "implemented"
