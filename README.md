@@ -1,27 +1,38 @@
 # SigmaOS-osquery
 
-SigmaOS integration component.
+> SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library
 
-## Features
+OSQuery-style endpoint visibility for SigmaOS: run SQL-ish queries over
+system state (processes, packages, users, config) and emit JSON.
 
-- Configuration management
-- Tool integration
+## Details
+
+- **Kind:** binary + library (`SigmaOS-osquery` / `SigmaOS_osquery`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-osquery <query|status|config|logs|version> [sql]
+sigmaos-osquery --json    # JSON output
+sigmaos-osquery --help
+```
+
+`query` evaluates the supported table set; `present`/`absent` assertions
+support compliance-style checks.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-security-scanners](https://github.com/AaryanSinghChauhan09/SigmaOS-security-scanners)
+- [SigmaOS-audit](https://github.com/AaryanSinghChauhan09/SigmaOS-audit)
