@@ -34,5 +34,5 @@ support compliance-style checks.
 
 ## See Also
 
-- [SigmaOS-security-scanners](https://github.com/AaryanSinghChauhan09/SigmaOS-security-scanners)
-- [SigmaOS-audit](https://github.com/AaryanSinghChauhan09/SigmaOS-audit)
+- [SigmaOS-security-audit](https://github.com/AaryanSinghChauhan09/SigmaOS-security-audit)
+- [SigmaOS-auditd](https://github.com/AaryanSinghChauhan09/SigmaOS-auditd)
