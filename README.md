@@ -1,6 +1,6 @@
 # SigmaOS-osquery
 
-> SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library
+> Front-end over the `SigmaOS_osquery` integration library
 
 OSQuery-style endpoint visibility for SigmaOS: run SQL-ish queries over
 system state (processes, packages, users, config) and emit JSON.

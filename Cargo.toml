@@ -3,6 +3,6 @@ name = "SigmaOS-osquery"
 version = "0.1.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
-description = "SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library"
+description = "Front-end over the `SigmaOS_osquery` integration library"
 
 [dependencies]
